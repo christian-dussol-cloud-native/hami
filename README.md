@@ -8,7 +8,7 @@ Part of **CNCF Project Focus** series, exploring cloud-native technologies in de
 
 This repository contains learning materials and educational examples for **HAMi** (Heterogeneous AI Computing Virtualization Middleware), the CNCF project for GPU virtualization and sharing on Kubernetes.
 
-**Educational focus.** Real code and examples.
+**Labs.** This episode uses the official HAMi labs rather than a lab of my own, and every output in the carousel carries the lab it came from. Start at [project-hami.io/tutorials](https://project-hami.io/tutorials).
 
 ### [carousel/](./carousel)
 
